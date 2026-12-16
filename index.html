@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abonelerim – Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f5ff;
+      --card: #ffffff;
+      --text: #1c1830;
+      --muted: #5b5570;
+      --accent: #6d4aff;
+      --border: #e6e1f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0a14;
+        --card: #15111f;
+        --text: #f0edf9;
+        --muted: #b3acc8;
+        --accent: #a78bfa;
+        --border: #2a2340;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px clamp(20px, 5vw, 44px);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+    }
+    h1 { font-size: clamp(26px, 4vw, 34px); line-height: 1.25; margin: 0 0 6px; }
+    h2 { font-size: 20px; margin: 32px 0 10px; }
+    h3 { font-size: 16px; margin: 22px 0 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    .muted { color: var(--muted); }
+    .accent { color: var(--accent); font-weight: 600; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .note {
+      border-left: 4px solid var(--accent);
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    a { color: var(--accent); }
+    code { font-size: 0.95em; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Abonelerim – Gizlilik Politikası</h1>
+    <p class="meta">Son güncelleme: 16 Aralık 2026 · Uygulama: Abonelerim (<code>com.ysf.abonelerim</code>)</p>
+
+    <p>
+      Bu gizlilik politikası, <strong>Abonelerim</strong> mobil uygulamasının
+      (bundan sonra “Uygulama”) kişisel verilerinizi nasıl işlediğini açıklar.
+      Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.
+    </p>
+
+    <div class="note">
+      <strong>Özet:</strong> Abonelerim sizden hesap açmanızı istemez,
+      abonelik verilerinizi sunucuya göndermez ve reklam/analitik takibi yapmaz.
+      Girdiğiniz tüm veriler yalnızca kendi cihazınızda, şifrelenmiş olarak saklanır.
+    </div>
+
+    <h2>1. Hangi veriler işleniyor?</h2>
+    <p>Uygulamaya sizin girdiğiniz veriler:</p>
+    <ul>
+      <li>Abonelik adı, ücreti, para birimi, ödeme döngüsü ve kategorisi</li>
+      <li>Başlangıç ve bir sonraki yenileme tarihleri</li>
+      <li>Hatırlatma günleri, bildirim saati ve isteğe bağlı notlar</li>
+      <li>Profilde görünen ad, ana para birimi, tema tercihi ve döviz kurları</li>
+    </ul>
+    <p>
+      Bu veriler <strong>yalnızca cihazınızda</strong> tutulur. Sunucularımıza
+      veya üçüncü taraflara aktarılmaz. Uygulama içinde kullanıcı hesabı,
+      oturum açma veya bulut senkronizasyonu yoktur.
+    </p>
+
+    <h2>2. Veriler nerede ve nasıl saklanıyor?</h2>
+    <p>
+      Abonelik ve ayar verileri, Android’in <strong>EncryptedSharedPreferences</strong>
+      altyapısıyla AES-256 şifreleme kullanılarak cihazınızın özel uygulama
+      alanında saklanır. Şifreleme anahtarı Android Keystore’da tutulur.
+      Android yedekleme (bulut yedeği ve cihazdan cihaza transfer) bu veriler
+      için kapalıdır; böylece şifreli veri başka bir cihaza taşınmaz.
+    </p>
+
+    <h2>3. İnternet kullanımı ve döviz kurları</h2>
+    <p>
+      Uygulama yalnızca siz “Kurları güncelle” dediğinizde interneti kullanır.
+      Güncel döviz kurları için <span class="accent">open.er-api.com</span>
+      adresine istek gönderilir. Bu istek sırasında:
+    </p>
+    <ul>
+      <li>Abonelikleriniz veya kişisel verileriniz gönderilmez.</li>
+      <li>Yalnızca standart teknik bağlantı bilgileri (IP adresi gibi) ilgili
+          servis tarafından işlenebilir. Bu işleme o servisin kendi gizlilik
+          politikası tabidir.</li>
+      <li>İnternet yoksa uygulama son kaydedilen kurlarla çalışmaya devam eder.</li>
+    </ul>
+
+    <h2>4. Bildirimler</h2>
+    <p>
+      Yenileme hatırlatmaları tamamen cihazınızda planlanır ve gösterilir.
+      Bildirim göndermek için Android bildirim izni gerekir; izni vermezseniz
+      yalnızca hatırlatma bildirimleri gösterilmez, uygulamanın diğer
+      özellikleri çalışmaya devam eder.
+    </p>
+
+    <h2>5. Reklam, analitik ve izleme</h2>
+    <p>
+      Uygulamada reklam, üçüncü taraf analitik aracı, çökme raporlama servisi,
+      çerez veya kullanıcı izleme teknolojisi <strong>bulunmaz</strong>.
+      Verileriniz reklam veya pazarlama amacıyla kullanılmaz.
+    </p>
+
+    <h2>6. Verilerinizin silinmesi</h2>
+    <p>
+      Tüm veriler cihazınızda olduğu için uygulamayı kaldırdığınızda
+      (Android Ayarlar → Uygulamalar → Abonelerim → Kaldır) abonelik ve ayar
+      verileri de cihazdan silinir. Uygulama içindeki düzenleme ekranlarından
+      tek tek abonelik silebilir veya aboneliği iptal edebilirsiniz.
+    </p>
+
+    <h2>7. Çocukların gizliliği</h2>
+    <p>
+      Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bu yaş grubundan
+      bilerek kişisel veri toplamaz. Uygulama hesap oluşturmadığı ve verileri
+      sunucuya göndermediği için çocuklara ait özel bir veri işleme süreci yoktur.
+    </p>
+
+    <h2>8. Haklarınız</h2>
+    <p>
+      6698 sayılı KVKK kapsamında verileriniz hakkında bilgi talep etme,
+      düzeltme veya silme haklarınız bulunur. Verileriniz cihazınızda
+      tutulduğundan bu işlemleri doğrudan uygulama içinden veya uygulamayı
+      kaldırarak yapabilirsiniz. Ek sorularınız için aşağıdaki iletişim
+      adresini kullanabilirsiniz.
+    </p>
+
+    <h2>9. Politika değişiklikleri</h2>
+    <p>
+      Bu politika zaman zaman güncellenebilir. Önemli değişikliklerde bu sayfa
+      üzerinden yeni sürüm ve tarih yayımlanır. Güncel sürüm her zaman bu
+      sayfada yer alır.
+    </p>
+
+    <h2>10. İletişim</h2>
+    <p>
+      Gizlilikle ilgili soru, talep veya şikâyetleriniz için:<br />
+      <strong>E-posta:</strong> <a href="mailto:devpyusuf@protonmail.com">devpyusuf@protonmail.com</a><br />
+      <strong>Geliştirici:</strong> Yusuf
+    </p>
+
+    <footer>
+      © 2026 Abonelerim. Bu sayfa Google Play gizlilik politikası gereksinimleri
+      için hazırlanmıştır.
+    </footer>
+  </main>
+</body>
+</html>
