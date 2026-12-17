@@ -66,18 +66,23 @@
 <body>
   <main>
     <h1>Abonelerim – Gizlilik Politikası</h1>
-    <p class="meta">Son güncelleme: 16 Aralık 2026 · Uygulama: Abonelerim (<code>com.ysf.abonelerim</code>)</p>
+    <p class="meta">Son güncelleme: 17 Aralık 2026 · Uygulama: Abonelerim (<code>com.ysf.abonelerim</code>)</p>
 
     <p>
       Bu gizlilik politikası, <strong>Abonelerim</strong> mobil uygulamasının
       (bundan sonra “Uygulama”) kişisel verilerinizi nasıl işlediğini açıklar.
-      Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.
+      Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz. Premium
+      abonelik ve satın alma koşulları için ayrıca
+      <a href="terms.html">Kullanım Şartları</a> sayfasına bakabilirsiniz.
     </p>
 
     <div class="note">
       <strong>Özet:</strong> Abonelerim sizden hesap açmanızı istemez,
-      abonelik verilerinizi sunucuya göndermez ve reklam/analitik takibi yapmaz.
-      Girdiğiniz tüm veriler yalnızca kendi cihazınızda, şifrelenmiş olarak saklanır.
+      abonelik verilerinizi veya ödeme bilgilerinizi kendi sunucularımıza
+      göndermez; reklam ve analitik takibi yapmaz. Girdiğiniz tüm veriler ve
+      premium durumunuz yalnızca kendi cihazınızda, şifrelenmiş olarak saklanır.
+      Premium satın alma ve abonelik ödemeleri Google Play faturalandırma
+      sistemi üzerinden Google Play tarafından yürütülür.
     </div>
 
     <h2>1. Hangi veriler işleniyor?</h2>
@@ -87,27 +92,36 @@
       <li>Başlangıç ve bir sonraki yenileme tarihleri</li>
       <li>Hatırlatma günleri, bildirim saati ve isteğe bağlı notlar</li>
       <li>Profilde görünen ad, ana para birimi, tema tercihi ve döviz kurları</li>
+      <li>
+        Premium yetkinizi doğrulamak için Google Play’den alınan satın alma
+        durumu (hangi ürünün/planın etkin olduğu ve doğrulama zamanı gibi
+        teknik bilgiler)
+      </li>
     </ul>
     <p>
       Bu veriler <strong>yalnızca cihazınızda</strong> tutulur. Sunucularımıza
       veya üçüncü taraflara aktarılmaz. Uygulama içinde kullanıcı hesabı,
-      oturum açma veya bulut senkronizasyonu yoktur.
+      oturum açma veya bulut senkronizasyonu yoktur. Kart, banka hesabı veya
+      ödeme yöntemi bilgileriniz Uygulama tarafından hiçbir zaman görülmez,
+      istenmez veya saklanmaz.
     </p>
 
     <h2>2. Veriler nerede ve nasıl saklanıyor?</h2>
     <p>
-      Abonelik ve ayar verileri, Android’in <strong>EncryptedSharedPreferences</strong>
-      altyapısıyla AES-256 şifreleme kullanılarak cihazınızın özel uygulama
-      alanında saklanır. Şifreleme anahtarı Android Keystore’da tutulur.
-      Android yedekleme (bulut yedeği ve cihazdan cihaza transfer) bu veriler
-      için kapalıdır; böylece şifreli veri başka bir cihaza taşınmaz.
+      Abonelik, ayar ve premium durumu verileri, Android’in
+      <strong>EncryptedSharedPreferences</strong> altyapısıyla AES-256
+      şifreleme kullanılarak cihazınızın özel uygulama alanında saklanır.
+      Şifreleme anahtarı Android Keystore’da tutulur. Android yedekleme
+      (bulut yedeği ve cihazdan cihaza transfer) bu veriler için kapalıdır;
+      böylece şifreli veri başka bir cihaza taşınmaz.
     </p>
 
     <h2>3. İnternet kullanımı ve döviz kurları</h2>
     <p>
-      Uygulama yalnızca siz “Kurları güncelle” dediğinizde interneti kullanır.
-      Güncel döviz kurları için <span class="accent">open.er-api.com</span>
-      adresine istek gönderilir. Bu istek sırasında:
+      Uygulamanın kendi yaptığı ağ isteği yalnızca siz “Kurları güncelle”
+      dediğinizde gerçekleşir. Güncel döviz kurları için
+      <span class="accent">open.er-api.com</span> adresine istek gönderilir.
+      Bu istek sırasında:
     </p>
     <ul>
       <li>Abonelikleriniz veya kişisel verileriniz gönderilmez.</li>
@@ -116,8 +130,55 @@
           politikası tabidir.</li>
       <li>İnternet yoksa uygulama son kaydedilen kurlarla çalışmaya devam eder.</li>
     </ul>
+    <p>
+      Ayrıca premium satın alma, abonelik yönetimi ve satın alımların geri
+      yüklenmesi sırasında Uygulama, Google Play Billing aracılığıyla Google
+      Play ile iletişim kurar. Bu iletişim Google Play’in kendi gizlilik
+      politikasına tabidir; abonelik verileriniz Google Play’e gönderilmez.
+    </p>
 
-    <h2>4. Bildirimler</h2>
+    <h2>4. Premium, abonelik ve ödemeler</h2>
+    <p>
+      Uygulama ücretsiz olarak indirilir. Premium özellikler için isteğe bağlı
+      abonelik planları (3, 6 veya 12 aylık; her birinde 14 gün ücretsiz
+      deneme) ve tek seferlik ömür boyu Premium satın alma seçeneği sunulur.
+      Güncel fiyatlar satın alma sırasında Google Play ödeme ekranında yerel
+      para biriminizde gösterilir.
+    </p>
+    <ul>
+      <li>
+        Tüm ödemeler <strong>Google Play</strong> üzerinden Google’ın ödeme
+        altyapısıyla tahsil edilir. Geliştirici kart veya banka bilgilerinizi
+        görmez, işlemez ve saklamaz.
+      </li>
+      <li>
+        Abonelik ücretleri, ücretsiz deneme süresi sona erdikten sonra iptal
+        etmediğiniz sürece Google Play tarafından otomatik olarak tahsil edilir
+        ve abonelik aynı dönem için otomatik yenilenir. Aboneliğinizi Google
+        Play &gt; Ödemeler ve abonelikler &gt; Abonelikler bölümünden veya
+        Uygulamadaki “Aboneliği yönet” bağlantısından istediğiniz zaman
+        yönetebilir veya iptal edebilirsiniz.
+      </li>
+      <li>
+        Ücretsiz deneme hakkı Google Play tarafından belirlenir; aynı Google
+        hesabıyla daha önce deneme kullanıldıysa deneme sunulmayabilir.
+      </li>
+      <li>
+        Ömür boyu Premium tek seferlik bir ödemedir; otomatik yenilenmez ve
+        ücretsiz deneme içermez.
+      </li>
+      <li>
+        Uygulama, Google Play’den gelen satın alma doğrulamasını cihazınızda
+        şifreli olarak saklar ve premium özellikleri buna göre açar. Bu bilgi
+        geliştiriciye ait bir sunucuya gönderilmez.
+      </li>
+      <li>
+        İptal, iade ve fatura talepleri Google Play’in ilgili politikalarına
+        tabidir.
+      </li>
+    </ul>
+
+    <h2>5. Bildirimler</h2>
     <p>
       Yenileme hatırlatmaları tamamen cihazınızda planlanır ve gösterilir.
       Bildirim göndermek için Android bildirim izni gerekir; izni vermezseniz
@@ -125,29 +186,34 @@
       özellikleri çalışmaya devam eder.
     </p>
 
-    <h2>5. Reklam, analitik ve izleme</h2>
+    <h2>6. Reklam, analitik ve izleme</h2>
     <p>
       Uygulamada reklam, üçüncü taraf analitik aracı, çökme raporlama servisi,
       çerez veya kullanıcı izleme teknolojisi <strong>bulunmaz</strong>.
-      Verileriniz reklam veya pazarlama amacıyla kullanılmaz.
+      Verileriniz reklam veya pazarlama amacıyla kullanılmaz. Premium satın
+      almalar için Google Play Billing bileşeni kullanılır; bu bileşen yalnızca
+      ödeme ve satın alma doğrulaması için Google Play ile iletişim kurar.
     </p>
 
-    <h2>6. Verilerinizin silinmesi</h2>
+    <h2>7. Verilerinizin silinmesi</h2>
     <p>
-      Tüm veriler cihazınızda olduğu için uygulamayı kaldırdığınızda
-      (Android Ayarlar → Uygulamalar → Abonelerim → Kaldır) abonelik ve ayar
-      verileri de cihazdan silinir. Uygulama içindeki düzenleme ekranlarından
-      tek tek abonelik silebilir veya aboneliği iptal edebilirsiniz.
+      Tüm abonelik ve ayar verileri cihazınızda olduğu için uygulamayı
+      kaldırdığınızda (Android Ayarlar → Uygulamalar → Abonelerim → Kaldır)
+      abonelik, ayar ve premium önbellek verileri de cihazdan silinir.
+      Uygulama içindeki düzenleme ekranlarından tek tek abonelik silebilir
+      veya aboneliği iptal edebilirsiniz. Google Play’de tutulan satın alma
+      kayıtları Google’ın kendi politikalarına göre saklanır; bunları Google
+      Play hesabınızdan yönetebilirsiniz.
     </p>
 
-    <h2>7. Çocukların gizliliği</h2>
+    <h2>8. Çocukların gizliliği</h2>
     <p>
       Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bu yaş grubundan
       bilerek kişisel veri toplamaz. Uygulama hesap oluşturmadığı ve verileri
       sunucuya göndermediği için çocuklara ait özel bir veri işleme süreci yoktur.
     </p>
 
-    <h2>8. Haklarınız</h2>
+    <h2>9. Haklarınız</h2>
     <p>
       6698 sayılı KVKK kapsamında verileriniz hakkında bilgi talep etme,
       düzeltme veya silme haklarınız bulunur. Verileriniz cihazınızda
@@ -156,14 +222,14 @@
       adresini kullanabilirsiniz.
     </p>
 
-    <h2>9. Politika değişiklikleri</h2>
+    <h2>10. Politika değişiklikleri</h2>
     <p>
       Bu politika zaman zaman güncellenebilir. Önemli değişikliklerde bu sayfa
       üzerinden yeni sürüm ve tarih yayımlanır. Güncel sürüm her zaman bu
       sayfada yer alır.
     </p>
 
-    <h2>10. İletişim</h2>
+    <h2>11. İletişim</h2>
     <p>
       Gizlilikle ilgili soru, talep veya şikâyetleriniz için:<br />
       <strong>E-posta:</strong> <a href="mailto:devpysf@protonmail.com">devpysf@protonmail.com</a><br />
